@@ -1,0 +1,148 @@
+/* Elevated midnight, mineral teal and champagne palette. Layout and interactions stay intact. */
+:root{
+  --bg:#081426;
+  --panel:#101e31;
+  --panel2:#182941;
+  --stroke:rgba(209,222,238,.13);
+  --stroke2:rgba(209,222,238,.23);
+  --text:#f2f4f4;
+  --muted:#a9b7c7;
+  --cyan:#8ab8ec;
+  --teal:#6398ce;
+  --amber:#d6ad62;
+}
+body{background:var(--bg);color:var(--text)}
+.nav-wrap{background:rgba(7,17,34,.96);border-bottom-color:#c6d6ec15}
+.hero{background:radial-gradient(ellipse at 73% 52%,#172b49 0%,transparent 43%),linear-gradient(112deg,#081426 12%,#0b192b 53%,#101b2d)}
+.hero-grid{opacity:.24;background-image:linear-gradient(#a9cbed14 1px,transparent 1px),linear-gradient(90deg,#a9cbed14 1px,transparent 1px)}
+.brand-mark i{background:linear-gradient(140deg,#a8c9eb,#719acc);box-shadow:0 0 13px #8ab8ec38}
+.brand-mark i:nth-child(2),.brand-mark i:nth-child(3){background:#d6ad62}
+.hero h1,.section-head h2,.vision-copy h2,.route-grid h2,.forecast-grid h2,.region-copy h2,.cta-content h2{letter-spacing:-.045em}
+.hero h1 span,.section-head h2 span,.vision-copy h2 span,.route-grid h2 span,.forecast-grid h2 span,.cta-content h2 span,.region-copy h2 span{color:var(--cyan)}
+.button-primary{background:linear-gradient(115deg,#e1c27e,#c39a4b);color:#14223a;box-shadow:0 5px 24px #d6ad621c}
+.button-primary:hover{background:linear-gradient(115deg,#eed69e,#d8b76b);box-shadow:0 8px 30px #d6ad6233}
+.nav-cta{border-color:#d6ad6282;color:#f1e5cc}
+.metrics-band{background:#101d30;border-block-color:#cfddf01a}
+.metric{border-left-color:#d3dddf19}
+.section{background-color:#0b1728}
+.problem-section{background:linear-gradient(180deg,#0b1728,#101e31 72%,#101b2c)}
+.challenge-card{background:linear-gradient(145deg,#14243a,#101d30);border-color:#c9d8e71c;box-shadow:0 8px 24px #00000015}
+.challenge-card:hover{border-color:#d6ad6273;box-shadow:0 13px 32px #00000029}
+.compare-block{background:#121f32;border-color:#d5dfec24}
+.compare-col{border-left-color:#d5dfec24}
+.city-section{background:radial-gradient(ellipse at 52% 95%,#172944,transparent 60%),#101c2c;border-block-color:#d2deed1c}
+.twin-shell,.lab-grid,.signal-comparison,.vision-card,.dashboard,.forecast-card{box-shadow:0 18px 52px #00000017}
+.twin-shell{border-color:#c6d9d526}
+.twin-topbar,.twin-footer,.panel-foot{border-color:#d2dfd91c}
+.twin-canvas-wrap{background-color:#111d30;background-image:radial-gradient(ellipse at 52% 44%,#1b2c43 0%,#131f32 62%,#0c1728 100%),linear-gradient(#c0d5e10b 1px,transparent 1px),linear-gradient(90deg,#c0d5e10b 1px,transparent 1px)}
+.twin-panel,.lab-grid,.signal-comparison,.vision-card,.dashboard{background-color:#111e31;border-color:#ceddea20}
+.lab-visual,.chart-card{background-color:#101a20}
+.lab-section,.signal-section,.analytics-section,.architecture-section,.region-section{background-color:#0b1727}
+.signal-mode.adaptive{background:radial-gradient(ellipse at center bottom,#20375a5c,transparent 72%)}
+.vision-section{background:linear-gradient(112deg,#152844,#121f31 68%);border-block-color:#d4e0ed1c}
+.upload-zone{border-color:#8193a8;background:radial-gradient(ellipse,#1a2a40,#111d2e)}
+.upload-zone.drag-over{border-color:var(--amber);background:#283143}
+.analytics-section{background:linear-gradient(180deg,#0d1929,#101d30)}
+.dashboard-top,.dash-metrics,.table-head,.table-foot,.dashboard-disclaimer{border-color:#d0dcd91c}
+.dash-metrics article,.chart-card,.intersection-row,.forecast-summary{border-color:#d0dcd916}
+.chart-card{background:#101d2e}
+.route-section,.impact-section{background:#111e2f}
+.route-map{border-color:#c1d7ed30;background:radial-gradient(ellipse at 55% 50%,#1a2a43 0,#121f32 55%,#0e192a 100%)}
+.forecast-section{background:#0d1929;border-color:#d3deed20}
+.pipeline-line{background:#82998f}
+.pipeline-icon{background:#101d2e;border-color:#d6ad625c;color:var(--amber)}
+.stack-strip,.stack-list span{border-color:#d0dcd91b}
+.stack-list span{background:#17263a}
+.impact-grid article{background:linear-gradient(145deg,#182941,#132137);border-color:#d3deed20}
+.region-art{border-color:#c4dad326}
+.region-sky{background:linear-gradient(150deg,#203b5a 0%,#263a52 55%,#65563d 100%)}
+.region-buildings i{background:linear-gradient(90deg,#1e3045,#344a61);border-color:#c1d5e528}
+.region-buildings i:nth-child(5n){background:#2b4058}
+.region-buildings i:nth-child(3n+1)::before{background:repeating-linear-gradient(0deg,transparent 0 10px,#d6ad6244 10px 12px),repeating-linear-gradient(90deg,transparent 0 9px,#a8c2e32a 9px 11px)}
+.region-highway{background:linear-gradient(#343a40,#28313d);border-block-color:#dfbd7948}
+.region-highway>span{background:#dfbd7980}
+.region-pin:first-of-type{color:var(--amber);text-shadow:0 0 9px var(--amber)}
+.region-pin span{border-color:#d6ad6250;color:#e4dfd2}
+.region-art.city-lahore{background:linear-gradient(150deg,#213953,#57503d)}
+.region-art.city-islamabad{background:linear-gradient(150deg,#1d3b59,#344a4b)}
+.region-art.city-karachi{background:linear-gradient(150deg,#1b3653,#625543)}
+.cta-section{background:radial-gradient(ellipse at 76% 50%,#1a304b,#101d31 56%,#0a1627 100%)}
+.cta-circle{border-color:#8ab8ec33}
+.footer{background:#071120;border-top-color:#d5dfed1c}
+.button-quiet:hover,.nav-cta:hover{background:#d6ad6213}
+.route-select:focus-visible,.dashboard-filters select:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #d6ad62;outline-offset:3px}
+/* Alternating bright and deep sections create a clearer editorial rhythm. */
+.metrics-band,.city-section,.signal-section,.analytics-section,.forecast-section,.impact-section{background:#f2f5f9;color:#15253b;border-color:#d8e0ea}
+.metrics-band{background:linear-gradient(110deg,#eef3f9,#f8f9fb 56%,#edf3fa)}
+.metrics-intro .eyebrow,.section-head .eyebrow,.city-head .eyebrow{color:#596b80}
+.metrics-intro p,.section-head>p,.city-head-aside p,.signal-section .section-head>p,.impact-section .section-head>p{color:#52647a}
+.metric{border-left-color:#263b551e}
+.metric strong{color:#15253b}
+.metric small{color:#65758a}
+.challenge-card .card-index{color:#ad905c}
+.city-section{background:linear-gradient(145deg,#eaf0f7,#f6f8fb 48%,#edf2f8);border-block-color:#d5dfe9}
+.city-section .section-head h2{color:#14243a}
+.city-section .section-head h2 span{color:#527eaf}
+.city-section .demo-notice,.city-section .eyebrow{color:#62758a}
+.twin-shell{border-color:#ccd7e3;box-shadow:0 24px 70px #14243a18}
+.twin-topbar,.twin-footer{border-color:#ccd7e338}
+.city-section .twin-panel{background:#101e31;color:#f2f4f4}
+.city-section .panel-heading h3,.city-section .density-readout>div:first-child strong,.city-section .panel-stat-grid>div>b{color:#eef3f7}
+.city-section .twin-label b{color:#edf2f6}
+.city-section .panel-index,.city-section .intersection-status>span:nth-child(2) small,.city-section .density-readout>div:first-child>span,.city-section .panel-stat-grid small{color:#a9b7c7}
+.city-section .intersection-status>span:nth-child(2) b,.city-section .panel-stat-grid>div>b small{color:#d4dde5}
+.signal-section{background:linear-gradient(180deg,#f5f7fa,#eaf0f7)}
+.signal-section .section-head h2{color:#14243a}
+.signal-section .section-head h2 span{color:#507ba9}
+.signal-comparison{background:#fbfcfd;border-color:#d2dce7;box-shadow:0 16px 46px #172b4412}
+.signal-mode{color:#15253b}
+.signal-mode.adaptive{background:linear-gradient(150deg,#f9fbfe,#eaf2fa);border-left-color:#d2dce7}
+.mode-head>span{color:#66768a;border-color:#d5dee8}
+.mode-head>b{color:#15253b}
+.mode-head>small,.mode-stats>div>small{color:#687a8f}
+.mode-stats b{color:#203550}
+.mode-stats{border-top-color:#d8e0e9}
+.comparison-foot{color:#697c90;border-top-color:#d7e0e9}
+.vs-divider{color:#9a7740;background:#f5f1e8;border-color:#e0d3b9}
+.analytics-section{background:linear-gradient(145deg,#f3f6fa,#eaf0f7)}
+.analytics-section .section-head h2{color:#14243a}
+.analytics-section .section-head h2 span{color:#527eaf}
+.analytics-section .section-head>p{color:#52647a}
+.dashboard{background:#fbfcfd;border-color:#d2dce7;box-shadow:0 18px 55px #10243c15}
+.dashboard-top,.dash-metrics,.table-head,.table-foot,.dashboard-disclaimer{border-color:#d9e1e9}
+.dashboard-overline,.dash-metrics article>span,.chart-kicker,.chart-unit,.chart-legend,.donut-legend span,.table-head,.table-foot,.dashboard-disclaimer{color:#61748a}
+.dashboard-top h3,.chart-heading>div>b,.dash-metrics article>strong,.donut-chart>div>b,.intersection-row>span{color:#172a43}
+.dash-metrics article>small,.metric-up,.metric-down{color:#64778c}
+.dash-metrics article>strong small,.dash-metrics article>strong>span,.intersection-row>span:nth-child(2),.intersection-row>span:nth-child(3){color:#52667d}
+.dash-metrics article,.chart-card,.intersection-row{border-color:#e0e6ed}
+.chart-card{background:#fff}
+.table-head{background:#edf2f7}
+.donut-chart:before{background:#fff}
+.date-filter{border-color:#d2dce7}
+.date-filter button{color:#62738a}
+.date-filter button.active{color:#24456c;background:#dce9f7}
+.dashboard-filters select,.route-select{background:#fff;color:#253850;border-color:#d3dce7}
+.forecast-section{background:linear-gradient(140deg,#e9f0f8,#f6f8fa 58%,#eef3f8);border-color:#d5dfe9}
+.forecast-section .section-head h2{color:#15253b}
+.forecast-section .section-head h2 span{color:#557da5}
+.forecast-grid>div:first-child>p{color:#54677d}
+.forecast-note{color:#677a8d}
+.forecast-slider-wrap>label{color:#31465e}
+.forecast-card{background:#fbfcfd;border-color:#d2dce7;color:#182b45;box-shadow:0 16px 42px #13274412}
+.forecast-card .chart-heading>div>b{color:#182b45}
+.forecast-summary{background:#edf2f7;border-color:#d9e1e9}
+.forecast-summary>div>small,.forecast-risk{color:#65778b}
+.forecast-summary>div>b{color:#376a9d}
+.forecast-summary>div:last-child>b{color:#a77c34}
+.risk-meter{background:#dce3eb}
+.impact-section{background:linear-gradient(150deg,#f8f9fb,#edf2f8)}
+.impact-section .section-head h2{color:#15253b}
+.impact-section .section-head h2 span{color:#527eaf}
+.impact-grid article{background:linear-gradient(145deg,#fff,#f4f7fa);border-color:#d9e1e9;box-shadow:0 8px 24px #172b440b}
+.impact-grid article>span:first-child{color:#927446}
+.impact-grid article>b{color:#172a43}
+.impact-grid article>p,.impact-caveat{color:#5f7186}
+.impact-glyph{color:#376e9b15}
+@media(max-width:760px){.nav-links{background:#091629;border-bottom-color:#d0dced22}.hero{min-height:1000px}.city-scene{height:390px}}
+@media(max-width:390px){.hero{min-height:1080px}.city-scene{height:380px}}
+
